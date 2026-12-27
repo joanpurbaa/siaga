@@ -22,7 +22,7 @@ Konteks proyek hidup di repo, bukan di memori model.
 ## Peta folder
 - `siaga-app/`: app Expo SDK 58 (warga + petugas lapangan), kode dikerjakan tim. Setup sudah selesai (`siaga-app/SETUP.md`).
 - `docs/`: tautan ke `siaga-app/docs/`. Satu sumber, ikut ter-push bersama app.
-- `ui/Siaga.figcraft`: desain final, 50 layar, tidak ikut repo. Berkas biner, buka lewat FigCraft atau `figcraft-cli`.
+- `ui/Siaga.figcraft`: desain final, 50 layar, ikut repo. Berkas biner, buka lewat FigCraft atau `figcraft-cli`.
 - `siaga-web/`: web Admin BPBD. **Belum dibuat.**
 - Folder induk `siaga/` = satu repo git untuk semuanya (`origin`: github.com/joanpurbaa/siaga, publik). `siaga-app/` tidak punya `.git` sendiri lagi.
 

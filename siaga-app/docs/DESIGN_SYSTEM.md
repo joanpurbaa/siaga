@@ -1,7 +1,7 @@
 # Design System: Siaga
 
 **Versi:** 1.0 (27 Des 2026)
-**Sumber visual:** `Siaga.figcraft` (tidak ada di repo ini, minta ke Joan). Halaman 01 berisi token dan 169 komponen, halaman 02 sampai 04 berisi 50 layar.
+**Sumber visual:** `ui/Siaga.figcraft` (di root repo). Halaman 01 berisi token dan 169 komponen, halaman 02 sampai 04 berisi 50 layar.
 **Aturan:** baca dokumen ini sebelum mengubah layar apa pun, di FigCraft maupun di kode. Bila berkas FigCraft dan dokumen ini berbeda, tanya user mana yang benar.
 
 ## 1. Gagasan

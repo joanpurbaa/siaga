@@ -10,7 +10,7 @@ siaga-app/               repo ini: Expo SDK 58, warga + petugas
   docs/                  CONTEXT, PRD, DESIGN_SYSTEM, ARCHITECTURE, skills/
   src/                   kode app (masih template)
 siaga-web/               Next.js, Admin BPBD (belum dibuat, di luar repo ini)
-Siaga.figcraft           desain (di luar repo ini)
+Siaga.figcraft           desain (di `ui/` pada root repo)
 ```
 
 ## 2. Stack app

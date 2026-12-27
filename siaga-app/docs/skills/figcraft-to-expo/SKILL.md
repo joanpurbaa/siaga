@@ -7,7 +7,7 @@ description: Use when building Siaga mobile UI. Slices FigCraft into Expo.
 
 ## 1. Sebelum menulis kode
 - Langkah `SETUP.md` §3 (bersihkan template, token, huruf) harus sudah selesai. Bila belum, kerjakan itu dulu.
-- Butuh `Siaga.figcraft`. Berkas itu tidak ada di repo. Tanpa berkas itu, minta ke pemilik proyek; jangan menebak tampilannya.
+- Butuh `ui/Siaga.figcraft` (di root repo). Bila tidak bisa dibuka, minta ekspor ke pemilik proyek; jangan menebak tampilannya.
 - Baca `docs/CONTEXT.md` (§3, §7, §8), `docs/DESIGN_SYSTEM.md`, dan `docs/ARCHITECTURE.md` §9 untuk route.
 - Cari kode lewat graph dulu: `graphify query "<pertanyaan>"`. Buka hanya file yang ditunjuk.
 - API Expo: `npx @expo/agent-cli docs:search <kata kunci>`, jangan dari ingatan.

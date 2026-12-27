@@ -18,7 +18,7 @@ Siaga dibuat untuk sebuah lomba. Asalnya proyek Sigap, milik Joan (pemilik proye
 ## 3. Status sekarang (27 Des 2026)
 | Bagian | Keadaan |
 |---|---|
-| Desain | Selesai: `Siaga.figcraft` (tidak ada di repo ini, minta ke Joan), 50 layar (26 warga, 9 petugas, 15 admin), 169 komponen |
+| Desain | Selesai: `ui/Siaga.figcraft` (di root repo), 50 layar (26 warga, 9 petugas, 15 admin), 169 komponen |
 | Dokumen | PRD, Design System, Arsitektur, dan 2 skill proyek siap |
 | Setup app (repo ini) | Selesai: paket, `app.json`, ikon aplikasi, Metro, ESLint, dokumen. Lihat `SETUP.md` |
 | Kode app | `src/` masih template Expo. **Belum ada fitur**, dikerjakan tim |
@@ -140,3 +140,4 @@ Nomor 1 sampai 8 dibawa dari Sigap karena alasannya masih berlaku. Nomor 9 dan s
 - 27 Des: Knowledge dan resep setup ditambahkan ke `siaga-app/` (permintaan user): `SETUP.md`, `CLAUDE.md`, README Siaga, aturan inti di `AGENTS.md`, tautan skill lokal. Nama ikon Phosphor di DS dikoreksi (akhiran `Icon`). Verifikasi: resep dijalankan di salinan sementara sampai APK rilis terbuka di emulator; kode template belum diubah.
 - 27 Des: Setup `siaga-app` selesai tanpa menyentuh `src/` (permintaan Joan, kode dikerjakan tim): paket, `app.json`, ikon aplikasi dari logo Siaga, Metro, ESLint, script. Dokumen dipindahkan ke `docs/` di repo ini supaya ikut ter-clone. Verifikasi: di salinan bersih, `npm ci`, typecheck, lint, dan `expo-doctor` 20/20 lolos; APK rilis arm64 (57 MB) terbuka di emulator dengan ikon dan splash Siaga; `reset-project` juga dicoba. iOS dan Windows belum dites.
 - 27 Des: Repo digabung ke folder induk `siaga/` (permintaan Joan). `.git` lama `siaga-app` (1 commit template) dipindah ke `~/Dev/work/siaga-app.git.bak`, `.gitignore` induk ditambahkan, `Siaga.figcraft` tetap di luar repo. Verifikasi: isi staging dipindai, tanpa env, kunci, atau `node_modules`.
+- 27 Des: `ui/Siaga.figcraft` dimasukkan ke repo (permintaan Joan), dokumen yang menyebutnya di luar repo disesuaikan. Verifikasi: hash berkas di commit sama dengan berkas lokal.

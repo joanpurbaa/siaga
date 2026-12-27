@@ -11,7 +11,7 @@ Offline-first emergency map for residents of Bandung: warga (resident) and petug
 4. `docs/PRD.md`: features W-01..W-10, P-01..P-06, A-01..A-08.
 5. `SETUP.md`: how to run, plus the one-time first coding steps in §3. **`src/` is still the Expo template until those are done.**
 
-The design file `Siaga.figcraft` is not in this repo. If you need a screen you cannot see, ask for the file or an export. Do not guess the layout.
+The design file is `../ui/Siaga.figcraft` (binary, open it with FigCraft). If you cannot open it, ask for an export. Do not guess the layout.
 
 ### Session protocol
 - **Start:** read `docs/CONTEXT.md`, then `git log --oneline -10` and `git status --short`.

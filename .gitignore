@@ -29,6 +29,3 @@ graphify-out/
 
 # macOS
 .DS_Store
-
-# desain biner, dibagikan terpisah (minta ke Joan)
-*.figcraft
