@@ -1,0 +1,68 @@
+{
+  "expo": {
+    "name": "Siaga",
+    "slug": "siaga-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "siaga",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "bundleIdentifier": "id.siaga.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#1538A0",
+        "foregroundImage": "./assets/images/android-icon-foreground.png",
+        "monochromeImage": "./assets/images/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "package": "id.siaga.app"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#1538A0",
+          "image": "./assets/images/splash-icon.png",
+          "imageWidth": 96
+        }
+      ],
+      "expo-font",
+      "expo-asset",
+      "expo-secure-store",
+      "@maplibre/maplibre-react-native",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Siaga memakai kamera untuk scan QR resmi BPBD di posko.",
+          "microphonePermission": false,
+          "recordAudioAndroid": false
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Siaga memakai lokasi untuk menunjukkan arah ke bantuan terdekat."
+        }
+      ],
+      [
+        "expo-nearby-connections",
+        {
+          "bonjourServicesName": "siaga",
+          "localNetworkUsagePermissionText": "Siaga memakai jaringan lokal untuk mengirim kabar keluarga ke HP di sekitar tanpa internet.",
+          "bluetoothUsagePermissionText": "Siaga memakai Bluetooth untuk mengirim kabar keluarga ke HP di sekitar tanpa internet."
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    },
+    "platforms": [
+      "android",
+      "ios"
+    ]
+  }
+}

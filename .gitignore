@@ -1,0 +1,34 @@
+# dependencies
+node_modules/
+
+# env dan rahasia
+.env
+.env.*
+!.env.example
+.keys/
+*.key
+*.pem
+*.p8
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.mobileprovision
+credentials.json
+.claude/settings.local.json
+
+# hasil build dan cache
+.expo/
+.next/
+dist/
+build/
+coverage/
+*.log
+*.tsbuildinfo
+graphify-out/
+
+# macOS
+.DS_Store
+
+# desain biner, dibagikan terpisah (minta ke Joan)
+*.figcraft
