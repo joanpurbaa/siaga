@@ -21,7 +21,7 @@ Siaga dibuat untuk sebuah lomba. Asalnya proyek Sigap, milik Joan (pemilik proye
 | Desain | Selesai: `ui/Siaga.figcraft` (di root repo), 50 layar (26 warga, 9 petugas, 15 admin), 169 komponen |
 | Dokumen | PRD, Design System, Arsitektur, dan 2 skill proyek siap |
 | Setup app (repo ini) | Selesai: paket, `app.json`, ikon aplikasi, Metro, ESLint, dokumen. Lihat `SETUP.md` |
-| Kode app | `src/` masih template Expo. **Belum ada fitur**, dikerjakan tim |
+| Kode app | Slicing UI Warga (26 layar) & Petugas lapangan (9 layar) selesai dengan data contoh; logika kripto/PMTiles/Nearby belum dihubungkan |
 | `siaga-web/` | Belum dibuat |
 | Kunci BPBD Siaga | Belum dibuat |
 
@@ -141,3 +141,5 @@ Nomor 1 sampai 8 dibawa dari Sigap karena alasannya masih berlaku. Nomor 9 dan s
 - 27 Des: Setup `siaga-app` selesai tanpa menyentuh `src/` (permintaan Joan, kode dikerjakan tim): paket, `app.json`, ikon aplikasi dari logo Siaga, Metro, ESLint, script. Dokumen dipindahkan ke `docs/` di repo ini supaya ikut ter-clone. Verifikasi: di salinan bersih, `npm ci`, typecheck, lint, dan `expo-doctor` 20/20 lolos; APK rilis arm64 (57 MB) terbuka di emulator dengan ikon dan splash Siaga; `reset-project` juga dicoba. iOS dan Windows belum dites.
 - 27 Des: Repo digabung ke folder induk `siaga/` (permintaan Joan). `.git` lama `siaga-app` (1 commit template) dipindah ke `~/Dev/work/siaga-app.git.bak`, `.gitignore` induk ditambahkan, `Siaga.figcraft` tetap di luar repo. Verifikasi: isi staging dipindai, tanpa env, kunci, atau `node_modules`.
 - 27 Des: `ui/Siaga.figcraft` dimasukkan ke repo (permintaan Joan), dokumen yang menyebutnya di luar repo disesuaikan. Verifikasi: hash berkas di commit sama dengan berkas lokal.
+- 29 Des: Reset template Expo, pasang `theme.ts`, font Barlow/Barlow Condensed, komponen dasar DS, dan slicing UI Warga (26 layar) + Petugas lapangan (9 layar) dengan data contoh Bandung. Verifikasi: `npm run typecheck` dan `npm run lint` (0 error) lolos.
+- 30 Des: Penyelarasan 1:1 UI Warga (5 tab + layar stack) mengikuti komponen Halaman 1 `Siaga.figcraft` (radius 6/8/10, shadow hanya untuk overlay peta `KartuTitik`/`RelKategori`/`Pin`, ubin 3x2 halaman depan, pita darurat, bar navigasi dengan ikon Phosphor yang sesuai). Verifikasi: `npm run typecheck`, `npm run lint` (0 error), dan 5 tab diperiksa lewat screenshot di emulator `Medium_Phone_API_37.0`.
