@@ -64,8 +64,7 @@
     "ios": "expo run:ios",
     "lint": "expo lint",
     "typecheck": "expo customize tsconfig.json && tsc --noEmit",
-    "postinstall": "node -e \"require('fs').copyFileSync('node_modules/react-native-nitro-modules/android/fix-prefab.gradle','node_modules/expo-nearby-connections/android/fix-prefab.gradle')\"",
-    "reset-project": "node ./scripts/reset-project.js"
+    "postinstall": "node -e \"require('fs').copyFileSync('node_modules/react-native-nitro-modules/android/fix-prefab.gradle','node_modules/expo-nearby-connections/android/fix-prefab.gradle')\""
   },
   "private": true,
   "engines": {
